@@ -37,7 +37,7 @@ Spendwise/
 ├── Security/     AppLock (@Observable, LocalAuthentication) + LockScreen
 ├── Utilities/    Money formatting/parsing, Color hex
 └── Views/        Overview, Activity, EntryEditor, Budgets, Settings
-SpendwiseTests/   XCTest: 17 tests for math, parsing, CSV and SwiftData seeding
+SpendwiseTests/   XCTest: 15 tests for math, parsing, CSV and SwiftData seeding
 ```
 
 ## Run it
